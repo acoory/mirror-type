@@ -1,0 +1,45 @@
+{
+  "name": "mirror-type",
+  "version": "0.1.4",
+  "description": "Automatically sync database schema to TypeScript types and central platform",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "mirror-type": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "database",
+    "schema",
+    "typescript",
+    "sync",
+    "postgres",
+    "mysql",
+    "types"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "pg": "^8.11.3",
+    "mysql2": "^3.6.5",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@types/pg": "^8.10.9",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "directories": {
+    "example": "examples"
+  },
+  "type": "commonjs"
+}

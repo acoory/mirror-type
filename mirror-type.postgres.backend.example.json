@@ -1,0 +1,11 @@
+{
+  "mode": "backend",
+  "db": {
+    "url": "postgresql://user:password@localhost:5432/mydb",
+    "type": "postgres"
+  },
+  "privateKey": "your-private-key",
+  "watch": false,
+  "watchInterval": 60000,
+  "outputPath": "./generated/schema.d.ts"
+}

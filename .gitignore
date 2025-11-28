@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.env
+generated/
+*.tsbuildinfo
+.DS_Store
+mirror-type.config.json
+.schema-sync-meta.json
+generated/

@@ -1,0 +1,15 @@
+{
+  "mode": "backend",
+  "db": {
+    "host": "localhost",
+    "port": 3306,
+    "user": "root",
+    "password": "password",
+    "database": "mydb",
+    "type": "mysql"
+  },
+  "privateKey": "your-private-key",
+  "watch": false,
+  "watchInterval": 60000,
+  "outputPath": "./generated/schema.d.ts"
+}

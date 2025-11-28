@@ -1,0 +1,7 @@
+{
+  "mode": "frontend",
+  "publicKey": "your-public-key",
+  "watch": true,
+  "watchInterval": 120000,
+  "outputPath": "./src/types/schema.d.ts"
+}
